@@ -1,2 +1,3 @@
 Nombre: Gonzalez Casatneda Diana Paola
 edad: 17 years
+Espeialidad: Ingieneria en redes digitales
